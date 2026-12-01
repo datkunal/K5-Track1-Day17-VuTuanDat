@@ -280,9 +280,20 @@ Thành viên: Vũ Tuấn Đạt (2A202603744), phỏng vấn P1, cho tất cả 
 ## 5. Reflection
 
 ### Vũ Tuấn Đạt · 2A202603744
-1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?
-2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?
-3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
+
+**1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+
+Thao tác bấm trên app ngân hàng thực chất rất nhanh (15–20 giây); ở ca P1, người dùng không ngại thao tác trong app như giả thuyết Pain A. P1 trì hoãn vì đang bận (sắp vào họp, đúng situation của A) và vì ngại tự tính chia bill lẻ, một rào cản nằm ngoài cả A lẫn B. Khi chuyển thật, phần lâu nhất lại là lội tin nhắn tìm số tài khoản, tức là ở khâu trước khi mở app. Đồng thời, áp lực tâm lý rõ hơn lại nằm ở người ứng tiền trước (ngại nhắc nợ lắt nhắt).
+
+**2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+
+- **Câu hỏi hiệu quả:** câu hỏi về mốc thời gian trì hoãn ("Từ lúc biết phải trả đến lúc chuyển xong là bao lâu?") và câu hỏi đào sâu vào thói quen cũ ("Chuyển 5–6 lần rồi sao vẫn chọn người nhận mới?") giúp bóc tách được hành vi thật thay vì lời nói chung chung.
+- **Chỗ dẫn dắt / bỏ lỡ:** câu "Phần nào làm bạn thấy lâu nhất?" hơi hướng người dùng tìm ra cái khó. Ngoài ra, mình đã bỏ lỡ hai tín hiệu đắt giá: (1) P1 kể chị đồng nghiệp quét mã QR trả cả bill "để cả nhóm đi về cho nhanh" nhưng mình chưa đào sâu xem vì sao không ai chia tiền ngay tại quán; (2) P1 nhắc có gọi thêm một cái nem cua bể riêng nhưng vẫn chuyển 52k theo tin nhắn của bạn khác "cho đỡ phải mở lại ảnh hóa đơn để chia". Mình chưa hỏi số đó đã tính món riêng chưa, và P1 có làm gì với phần chênh không.
+
+**3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+
+- **Hỏi ai:** phỏng vấn nhóm người thường xuyên đứng ra ứng tiền hoặc giữ quỹ nhóm (như chị đồng nghiệp trả bill bún chả) để hiểu nỗi đau ở chiều ngược lại.
+- **Hỏi gì:** tập trung vào khoảnh khắc ngay tại bàn ăn, lúc phát sinh giao dịch (ví dụ: "Lúc chị ấy quét mã trả tiền ở quán, mọi người xung quanh đang làm gì?"), và hỏi lần gần nhất có người gọi món riêng thì cả nhóm đã chia tiền thế nào.
 
 ---
 
@@ -299,5 +310,7 @@ Công cụ: Claude (Claude Code). Người dùng: Vũ Tuấn Đạt.
 | Transcript | Không dùng AI để chép lời. Mình tự gõ từng chữ khi nghe ghi âm (riêng mục 0 diễn ra trước khi bật ghi âm nên ghi theo trí nhớ). AI chỉ định dạng file: đổi tên thật thành `P1` hoặc `[tên]`, đặt tiêu đề mục và ghi chú "[Đào sâu]" trong ngoặc vuông | Đối chiếu lại với ghi âm: TODO |
 | Interview Record (notes) | AI xếp các câu trong transcript vào 5 ô của mẫu Interview Record. Chỉ dùng câu có trong transcript | TODO: đối chiếu với ghi chép tay lúc phỏng vấn |
 | Insight Summary | AI gom các câu nguyên văn từ transcript vào bảng, đề xuất diễn giải, nhãn ủng hộ/bác bỏ và 3 insight. AI có đánh dấu những chỗ chỉ là suy đoán (ví dụ số 52k có khớp phần của P1 không), và lời của bạn bè P1 là P1 kể lại | **Bản đầu AI viết có lỗi, phát hiện khi rà lại toàn bài:** (1) quy "lục chat tìm số tài khoản" thành lý do hoãn, trong khi P1 chỉ nói đó là bước lâu nhất lúc chuyển; (2) bỏ sót lý do "sắp vào họp"; (3) ghi phần "bị nhắc, thấy ngại" của A là được ủng hộ, trong khi P1 không nói vậy; (4) kết luận directive "chỉ rút ngắn 15–20 giây", bỏ qua việc tìm người nhận theo lịch sử có thể bỏ được bước lục chat; (5) dùng chuyện sân cầu lông để xác nhận tiêu chí tuyển, trong khi lời P1 về chuyện này không khớp nhau. Tất cả đã sửa lại theo đúng lời trong transcript. TODO: tự rà lại từng nhãn ủng hộ/bác bỏ |
+
+| Reflection | Mình tự viết sau khi nghe lại phỏng vấn. AI chỉ rà bản của mình, đối chiếu với transcript, rồi chỉ ra các chỗ sai hoặc mâu thuẫn với README: gắn nhãn "Pain B" cho rào cản tính bill (B đã đổi thành người trả hộ); thêm "di chuyển" trong khi P1 không nói; viết "không hề", "lớn nhất" khi mới có 1 người; tả sai chuyện mã QR; gộp việc lục tin nhắn vào lý do hoãn; ghi "chưa hỏi lý do" chuyện 52k trong khi P1 đã nói lý do; và một câu hỏi về "tâm lý" thay vì hành vi | Mình tự quyết định sửa tất cả các chỗ trên. Nội dung và nhận định là của mình |
 
 AI **không** được dùng để tạo dữ liệu phỏng vấn, viết quote hay viết Reflection.
