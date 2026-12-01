@@ -10,6 +10,15 @@ Lab ngày 17 · Track 1 AI Product Management · ngày 1/12/2026.
 
 Mọi chỗ AI tham gia đều khai ở mục 6.
 
+**Chỗ khác format của đề vì làm một mình:**
+
+| Đề yêu cầu | Bài này | Ảnh hưởng |
+|---|---|---|
+| Nhóm 3 người, 3 cuộc phỏng vấn | 1 người, **1 cuộc phỏng vấn** (P1) | Không có đối chiếu giữa các người được phỏng vấn. Mục 4 chỉ là tín hiệu từ một ca, không nói tới pattern |
+| Phỏng vấn học viên ngoài nhóm, ngay trong giờ lab | Phỏng vấn **một người quen ngoài lớp**, ngoài giờ lab, vì mình vắng buổi học | P1 không biết gì về case, nên cũng không có nguy cơ đã nhìn thấy directive. P1 đồng ý thử prototype ngày 19 |
+| Ghép cặp, đổi vai interviewer và interviewee | Không có lượt đổi vai, mình chỉ làm interviewer | Mình không có trải nghiệm ở vai người được hỏi |
+| Mỗi người nháp Chặng 1 rồi nhóm hội tụ | Tự nháp, nhờ AI phản biện thay cho thành viên nhóm | Phần phản biện của AI được khai đầy đủ ở mục 6 |
+
 > Toàn bộ mục 2 và 3 là **giả thuyết**, chưa phải fact về người dùng. Câu chuyện ở mục 2.4 lấy từ trải nghiệm của chính mình nên **không được tính là evidence**.
 
 ---
